@@ -1,0 +1,2 @@
+# mcdonaldsprj
+for class mc
